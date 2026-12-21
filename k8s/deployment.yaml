@@ -17,7 +17,7 @@ spec:
       containers:
         - name: hello-gkc
           # gke-deploy automatically replaces this image with your newly built Artifact Registry image
-          image: us-central1-docker.pkg.dev/strange-bird-515711-g6/my-repo/hello-gkc:latest
+          image: us-central1-docker.pkg.dev/myproject71664/my-repo/hello-gkc:latest
           ports:
             - containerPort: 8080
           resources:
