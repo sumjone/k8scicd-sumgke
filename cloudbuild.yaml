@@ -29,7 +29,7 @@ substitutions:
   _REPOSITORY: my-repo
   _IMAGE: hello-gkc
   _GKE_ZONE: us-central1-a
-  _GKE_CLUSTER: cluster-1
+  _GKE_CLUSTER: sumcluster-1
   _K8S_MANIFEST: k8s/deployment.yaml
 
 images:
